@@ -4,13 +4,18 @@
 
 **Date & Location:** 15-03-2021 on Google Meet
 
-**Attendances:** Ahnaf Ismat Tasin(AIT), Shahnila(Sh), Anik Raihan Apurba(AA), Fatema Kishwar Jahan(FK), Simon Bin Ahmed(SBA)
+### Attendances: 
+* Ahnaf Ismat Tasin(AIT)
+* Shahnila(Sh)
+* Anik Raihan Apurba(AA)
+* Fatema Kishwar Jahan(FK)
+* Simon Bin Ahmed(SBA)
 
-## Decisions
+### Decisions
 * HTML, CSS & primarily Python are decided to be the programming languages.
 * Django is decided to be the back-end framework.
 
-## Actions
+### Actions
 * Conduct research regarding coding standards.
 * Conduct research regarding documentation tools.
 
