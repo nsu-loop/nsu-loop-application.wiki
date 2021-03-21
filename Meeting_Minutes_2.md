@@ -3,7 +3,12 @@
 > End Time: 10:20 PM
 > Date & Location: 19-03-2021 on Google Meet
 
-**Attendances:** Ahnaf Ismat Tasin(AIT), Shahnila(Sh), Anik Raihan Apurba(AA), Fatema Kishwar Jahan(FK), Simon Bin Ahmed(SBA)
+### Attendances: 
+* Ahnaf Ismat Tasin(AIT)
+* Shahnila(Sh)
+* Anik Raihan Apurba(AA) 
+* Fatema Kishwar Jahan(FK) 
+* Simon Bin Ahmed(SBA)
 
 ### Decisions
 * As Coding standard for the project, Python standard format will be used. Sample format is uploaded in GitHub Wiki.
