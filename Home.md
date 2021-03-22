@@ -1,3 +1,3 @@
-## Welcome to the NSU Loop application
+## Welcome to THE_NSU_LOOP Application
 
-This is a social media application that helps to connect everyone in a very simple way.
+This is a social media platform that helps to ensure every NSUer is on the path of good job-networking 
