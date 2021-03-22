@@ -1,8 +1,8 @@
 
-# coding standard ___
+# Coding standard ___
 Coding standards are collections of rules and guidelines that determine the programming style, procedures, and methods defined for a specific language to be followed for each piece of code in a programming language. These coding standard usually cover organization, indentation comments, declarations, statements, white space, naming conventions, programming practices, programming principles, programming rules of thumb, architectural best practices, etc.
 
-# purpose of using coding standard____
+# Purpose of using coding standard____
 1)	A coding standard gives a uniform appearance to the codes written by different engineers.
 2)	It improves readability, and maintainability of the code and it reduces complexity also.
 3)	It helps in code reuse and helps to detect error easily.
@@ -10,7 +10,7 @@ Coding standards are collections of rules and guidelines that determine the prog
 
 
 
-# python Coding standards__
+# Python Coding standards__
 # 	Indentation__
 
 Use of 4-space indentation and no tabs. 
@@ -26,7 +26,7 @@ To read easily and to distinguish between to lines of code a line length is kept
 
 
 
-# 	use of Comments
+# 	Use of Comments
 
 ## •	Block Comments
 
@@ -103,7 +103,7 @@ Imports should be grouped in the following order:
 # 	String Quotes
 In Python, single-quoted strings and double-quoted strings are the same.Pick a rule and stick to it.When a string contains single or double quote characters, however, use the other one to avoid backslashes in the string. It improves readability.
 
-# 	Control structures in python__
+# 	Control Structures in Python__
 (For making descions ,brancing )
 if /if-else /if-elif-el/while/for are used with colon and proper indentation and brancing and break should be used . bracets should not be use at al any cost..
 For example 
@@ -119,5 +119,5 @@ For example
 ### `while i < 6:`
 ###   `print(i)`
 ###   `i += 1`
-# 	file naming convention in python___
+# 	File naming convention in Python___
 modules (filenames) should have short, all-lowercase names, and they can contain underscores;
