@@ -58,7 +58,7 @@ then we need to   connect our Django with it .
 # About sphinx 
 A documentation system ,or tool through which  a plain text can  be translated from source file to various output format  basically created for  documentation of python language .there are many features of sphinix.. 
 ## Benefits of sphinx___
-1. •	Effortless documentation of objects for any domain.
-1. •	converts a set of plain text source files into various output formats, automatically producing cross-references, index, etc
-1. •	a bunch of markdown documents, can be converted into a series of HTML files, a PDF file (via LaTeX), and much more.
-A process  of documentation using sphinix___ https://www.youtube.com/watch?v=MeaDUypDAoI
+1. Effortless documentation of objects for any domain.
+1. Converts a set of plain text source files into various output formats, automatically producing cross-references, index, etc
+1. A bunch of markdown documents, can be converted into a series of HTML files, a PDF file (via LaTeX), and much more.
+A process of documentation using sphinix: https://www.youtube.com/watch?v=MeaDUypDAoI
