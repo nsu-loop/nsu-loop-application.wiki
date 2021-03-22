@@ -26,14 +26,14 @@ Python –m django –version
 ## Installing the Pycharm IDE and Creating first Django project
 
 1.  Go to the website and download pycharm community edition as it is free and open source.
-1.   https://www.jetbrains.com/pycharm/download/#section=windows
+1.  https://www.jetbrains.com/pycharm/download/#section=windows
 1.  Install pycharm and create new project
 1.  After creating project select your existing python interpreter and click on create.
 1.  Open CMD as administrator and locate to the project you just created.
 Type-
  django-admin startproject myproject
 
-1.  Locate to the manage.py in our cmd and type-
+1. Locate to the manage.py in our cmd and type-
 1. python manage.py runserver
 
 1.  Copy the starting development server  and paste it in the browser.
@@ -43,7 +43,7 @@ Type-
  
 
 
-# documenting our Django project using the Sphinx tool
+# Documenting our Django project using the Sphinx tool
 
 # Installing Sphinx
 First we should enter the virtual environment for our Django project.
@@ -55,9 +55,9 @@ Once we’ve installed Sphinx, we will need to create the document root folder. 
 sphinx-quickstart
 then we need to   connect our Django with it .
 
-# about sphinx 
-a documentation system ,or tool through which  a plain text can  be translated from source file to various output format  basically created for  documentation of python language .there are many features of sphinix.. 
-## benefits of sphinx___
+# About sphinx 
+A documentation system ,or tool through which  a plain text can  be translated from source file to various output format  basically created for  documentation of python language .there are many features of sphinix.. 
+## Benefits of sphinx___
 1. •	Effortless documentation of objects for any domain.
 1. •	converts a set of plain text source files into various output formats, automatically producing cross-references, index, etc
 1. •	a bunch of markdown documents, can be converted into a series of HTML files, a PDF file (via LaTeX), and much more.
