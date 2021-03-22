@@ -1,3 +1,3 @@
-## Welcome to THE_NSU_LOOP Application
+## Welcome to THE_NSU_LOOP 
 
-This is a social media platform that helps to ensure every NSUer is on the path of good job-networking 
+This is a social media application that aims to ensure every NSUer is on the path of good job-networking with other fellow NSUers, before & after graduation.
