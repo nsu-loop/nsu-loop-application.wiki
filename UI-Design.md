@@ -3,5 +3,6 @@
 ![](https://github.com/nsu-loop/nsu-loop-application/blob/master/wiki_images/Search.jpeg)
 ![](https://github.com/nsu-loop/nsu-loop-application/blob/master/wiki_images/Notification.jpeg)
 ![](https://github.com/nsu-loop/nsu-loop-application/blob/master/wiki_images/Simon_UI.jpg)
+![](https://github.com/nsu-loop/nsu-loop-application/blob/master/wiki_images/Fateema.jpg)
 ![](https://github.com/nsu-loop/nsu-loop-application/blob/master/wiki_images/friendui.jpeg)
 ![](https://github.com/nsu-loop/nsu-loop-application/blob/master/wiki_images/messageui.jpeg)
