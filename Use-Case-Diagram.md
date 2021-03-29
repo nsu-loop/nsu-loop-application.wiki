@@ -1,1 +1,1 @@
-Use Case Diagram
+![](https://github.com/nsu-loop/nsu-loop-application/blob/master/wiki_images/The%20NSU%20Loop.png)Use Case Diagram
