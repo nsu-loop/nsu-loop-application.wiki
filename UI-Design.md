@@ -6,3 +6,6 @@
 ![](https://github.com/nsu-loop/nsu-loop-application/blob/master/wiki_images/Fateema.jpg)
 ![](https://github.com/nsu-loop/nsu-loop-application/blob/master/wiki_images/friendui.jpeg)
 ![](https://github.com/nsu-loop/nsu-loop-application/blob/master/wiki_images/messageui.jpeg)
+![](https://github.com/nsu-loop/nsu-loop-application/blob/master/wiki_images/friendul.jpeg)
+![](https://github.com/nsu-loop/nsu-loop-application/blob/master/wiki_images/frindul.jpeg)
+![](https://github.com/nsu-loop/nsu-loop-application/blob/master/wiki_images/msgui.jpeg)
