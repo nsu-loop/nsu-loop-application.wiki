@@ -567,9 +567,9 @@ Blank notification
 * Users are familiar with web browsing and can interact with website.
 
 ### Post condition
-* Successful. Friend request is sent successfully
-* Unsuccessful. Friend request is not sent successfully
-* Display Error message	
+* Successful: Friend request is sent successfully
+* Unsuccessful: Friend request is not sent successfully
+* Exception: Display Error message	
 
 
 # Use case: message send and receive
@@ -607,6 +607,6 @@ Blank notification
 
 ### Post condition
 
-* Successful. Message sending is successful
-* Un-successful. Message sending is not successful
-* Error. Error message displayed and is requested to send message request again
+* Successful: Message sending is successful
+* Un-successful: Message sending is not successful
+* Error: Error message displayed and is requested to send message request again
