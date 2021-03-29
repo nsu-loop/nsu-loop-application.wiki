@@ -523,26 +523,67 @@ Exception – Stay in the same page if possible.
 * a registered user after registering can accept friend request 
 * a registered user Can delete friend request
 
+### Exception
+Blank notification
+
+* No database connection.
+* Required page not found.
+* Need to login again.
+* friend request is missing 
+* another user profile not found 
+* stay in the same page
+
+### Pre-condition
+* Need to create an account 
+* Need to do the registration  
+* Need other register user in the system to make connection
+* Need to know privacy policy
+* Need to know English language 
+* Users have devices that support internet service.
+* Users have internet connection.
+* Users are familiar with web browsing and can interact with website.
+
+### Post condition
+* Successful. Friend request is sent successfully
+* Unsuccessful. Friend request is not sent successfully
+* Display Error message	
+
+
+# Use case: message send and receive
+## Actor: Registered user, system, database
+
+### Description
+* after registering a registered user can send message through the system
+* after registering a registered user can read   message through the system
+* after registering a registered user can accept message through the system
+* after registering a registered user can delete message through the system
+* the system will notify the user if he/she gets any message 
+* the database will store the messages
 
 
 ### Exception
 
 Blank notification
-
-•	No database connection.
-•	Required page not found.
-•	Need to login again.
-•	friend request is missing 
-•	another user profile not found 
-•	stay in the same page
-
+* No database connection.
+* Required page not found.
+* Need to login again
+* Another user profile not found 
+* Message send is not   found
+* Empty   message box is shown
+* Stay in the same page
 
 ### Pre-condition
-•	Need to create an account 
-•	Need to do the registration  
-•	Need other register user in the system to make connection
-•	Need to know privacy policy
-•	Need to know English language 
-•	Users have devices that support internet service.
-•	Users have internet connection.
-•	Users are familiar with web browsing and can interact with website.
+* Need to create an account 
+* Need to do the registration  
+* Need other register user in the system to make connection
+* Need to know privacy policy
+* Need to know English language 
+* Users have devices that support internet service.
+* Users have internet connection.
+* Users are familiar with web browsing and can interact with website.
+
+### Post condition
+
+* Successful. Message sending is successful
+* Un-successful. Message sending is not successful
+* Error. Error message displayed and is requested to send message request again
