@@ -1,3 +1,6 @@
+![](https://github.com/nsu-loop/nsu-loop-application/blob/master/wiki_images/Anik%20Sign%20Up.jpg)
+![](https://github.com/nsu-loop/nsu-loop-application/blob/master/wiki_images/Anik%20Sign%20In.jpg)
 ![](https://github.com/nsu-loop/nsu-loop-application/blob/master/wiki_images/Search.jpeg)
 ![](https://github.com/nsu-loop/nsu-loop-application/blob/master/wiki_images/Notification.jpeg)
 ![](https://github.com/nsu-loop/nsu-loop-application/blob/master/wiki_images/Simon_UI.jpg)
+![](https://github.com/nsu-loop/nsu-loop-application/blob/master/wiki_images/Fatema%20Profile.jpg)
