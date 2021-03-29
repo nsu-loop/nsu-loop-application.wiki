@@ -26,6 +26,29 @@
 * Post update unsuccessful – Stay in the same page showing error message to user.
 * Exception – Stay on the same page if possible.  
 
+
+# Use Case Name: Create Profile
+## Actor:
+
+### Description
+* User has to provide mandatory information such as name, NSU ID, Work Experience etc)
+* User has to upload a profile photo
+* User can consult a HELP section while in the process.
+
+### Exception
+* No database connection
+* Profile is black
+* Profile page is not found
+* Need to login again
+
+### Pre-Condition
+* User has to register to create profile. 
+
+### Post-Condition
+* If successful, display success message & show the created profile in profile page
+* If unsuccessful, display error message if User input unsupported data type
+
+
 # Use Case Name: Create Post
 ## Actor: Registered User
 ### Description:
