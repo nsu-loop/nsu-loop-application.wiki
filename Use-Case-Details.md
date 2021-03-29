@@ -1,4 +1,4 @@
-# Use Case Name: Search By Name, Location and Organization/Institution 
+# Use Case Name: Search (By Name, Location and Organization/Institution) 
 ## Actor: Registered User
 ### Description:
  
@@ -511,3 +511,38 @@ Exception – Stay in the same page if possible.
 * Successful: User is logged out.
 * Unsuccessful: Due to server error or heavy traffic, users can’t open the web page after signing up or getting logged in and logged out.
 * Exception – Stay in the same page if possible.  
+
+
+# Use Case Name: Friend request send and receive
+## Actor: Registered user
+
+### Description
+
+* a registered user after registering can get friend request 
+* a registered user after registering can send friend request 
+* a registered user after registering can accept friend request 
+* a registered user Can delete friend request
+
+
+
+### Exception
+
+Blank notification
+
+•	No database connection.
+•	Required page not found.
+•	Need to login again.
+•	friend request is missing 
+•	another user profile not found 
+•	stay in the same page
+
+
+### Pre-condition
+•	Need to create an account 
+•	Need to do the registration  
+•	Need other register user in the system to make connection
+•	Need to know privacy policy
+•	Need to know English language 
+•	Users have devices that support internet service.
+•	Users have internet connection.
+•	Users are familiar with web browsing and can interact with website.
