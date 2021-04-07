@@ -1,0 +1,1 @@
+![SchemaDiagram](https://github.com/nsu-loop/nsu-loop-application/blob/master/wiki_images/TheNSULoop.png)
