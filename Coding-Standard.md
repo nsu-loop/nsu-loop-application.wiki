@@ -31,7 +31,7 @@ To read easily and to distinguish between to lines of code a line length is kept
 For a small section of code ,They are useful when we have to write several lines of code to perform a single action, such as importing data from a file or updating a database entry. They are important as they help others understand the purpose and functionality of a given code block.
 Start each line with a # followed by a single space.
 ### `For example__`
-###     `# Loop over i ten times and print out the value of i, followed by a`
+###     `# Loop over i ten times and print out the value of i`
 ###     `# new line character`
 ### `for i in range(0, 10):`
 ### `print(i, '\n')`
