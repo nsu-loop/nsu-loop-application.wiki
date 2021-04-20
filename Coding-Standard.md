@@ -14,16 +14,14 @@ Coding standards are collections of rules and guidelines that determine the prog
 # 	Indentation__
 
 Use of 4-space indentation and no tabs. 
-### `For example `
+### For example ___
 ### `def student(name, nid, phone, email):`
-### `print(name)`
-### `def function_name( variable_one,     variable_two,    variable_three,    variable_four):`
-###  `print(variable_one)`
+### `    print(name)`
+### `def function_name( variable_one, variable_two):`
+###  `   print(variable_one)`
 
 ## •	Indentation Following Line Breaks
 To read easily and to distinguish between to lines of code a line length is kept to a maximum of 79 characters
-
-
 
 
 # 	Use of Comments
@@ -39,30 +37,30 @@ Start each line with a # followed by a single space.
 ### `print(i, '\n')`
 
 ## •	Inline Comments
-Inline comments explain a single statement in a piece of code.  inline comments should be on the same line as the statement they refer to.Separated by   by two or more spaces from the statement. Should Start inline comments with a # and a single space, like block comments.
+Inline comments explain a single statement in a piece of code.  inline comments should be on the same line as the statement they refer to. Separated by   by two or more spaces from the statement. Should Start inline comments with a # and a single space, like block comments.
 ### `For example`
 ### `x = 5  # This is an inline comment`
 
 #  	Use of spaces  for comma’s___
-### ` For comma’s  example__a = f(1, 2) + g(3, 4)`
+### ` For comma’s  example a = f(1, 2) + g(3, 4)`
 
 # 	Naming Conventions 
 
 ## •	Choosing  name __Choosing names for our variables, functions, classes, is to use descriptive names to make it clear what the object represents.
 ### `name = 'John Smith'`
 ### `first_name, last_name = name.split()`
-### `print(last_name, first_name, sep=', ')`
+### `print(last_name, first_name)`
 
-## •	Class Names¬¬___
+## •	Class Names___
 Class names should normally use the Pascal Casing convention.
-### `class friend Request:`
+### `class FriendRequest:`
 ###       `...........`
-### `class Friend:`
+### `class FriendList:`
 ###       `......`
 ## •	Exception Names__
 Because exceptions should be classes, the class naming convention applies here. However,  the suffix "Error" on our exception names (if the exception actually is an error) will be used.
-## •	Function Names
-Function names should be lowercase, with words separated by underscores as necessary to improve readability.
+## •	Function Names___
+Function names should be lowercase, with words separated by underscores as necessary to improve readability.def keyword should be used at the beginning of function name .
 For example 
 ### `def my_function():`
 ### `print("Hello from a function")`
@@ -71,9 +69,9 @@ For example
 ### `For example__`
 ### `x, var, my_variable`
 ## •	method name____
-A lowercase word or words.  Words are separated with underscores to improve readability.
+A lowercase word or words.  Words are separated with underscores to improve readability. def keyword should be used at the beginning of  method name .
 ### `For example___`
-### `class class_name `
+
 ###     `def method_name () : `
 ###         `...... `
 ###   `method body`
@@ -100,12 +98,11 @@ Imports should be grouped in the following order:
 ### `import sys`
 ### `from subprocess import Popen, PIPE`
 
-# 	String Quotes
-In Python, single-quoted strings and double-quoted strings are the same.Pick a rule and stick to it.When a string contains single or double quote characters, however, use the other one to avoid backslashes in the string. It improves readability.
+
 
 # 	Control Structures in Python__
-(For making descions ,brancing )
-if /if-else /if-elif-el/while/for are used with colon and proper indentation and brancing and break should be used . bracets should not be use at al any cost..
+(For making decision , branching )
+if /if-else /if-elif /while/for are used with colon and proper indentation and branching and break should be used . brackets should not be use at all in any cost..
 For example 
 ## •	Selections___
 ### `a = 33`
