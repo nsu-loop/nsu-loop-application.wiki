@@ -83,9 +83,9 @@ A test case is a single basic unit of a test. It checks for a specific response 
 A test runner is the component which handles the order by which the tests are to be executed and provides the final outcome to the user. Although py.test defines its own test-framework, only its own runner can run its tests. Although pytest-runner is typically used to add pytest test runner support to maintained packages, pytest-runner may also be used to create standalone tests.
 
 ## Requirements
-   . import pytest
+       . import pytest
 
-   . Test name must start with test_FileName.py [set by default]    
+       . Test name must start with test_FileName.py [set by default]    
 
 ## Method testing
      # content of test_sample.py
