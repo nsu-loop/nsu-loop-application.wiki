@@ -77,7 +77,6 @@ It will be assumed that the users will possess good internet connectivity. Users
 ### 3.1 Functional Requirements
 * As a user, I want to register & login to the THE_NSU_LOOP platform:
 > There will be two different options in the homepage: Register and Sign-in. To sign-into the platform, A user must finish their registration first by provide the first name, last name, email address, user name, password (and retype password). Furthermore, the user must confirm their email and password. Nevertheless, if there have many usernames in one name, then the user needs to change his or her username. The registration information is stored on the database and in future the user will be logged in by providing email and password.
-
 > Confirmation:
 There should be a few confirmations or pop up notification in the page. For example, “Account Registration Successful!” and proceed to refer to login page. If registration is unsuccessful, one of the following applicable messages will display:
 “Email address in wrong format”
@@ -87,40 +86,31 @@ There should be a few confirmations or pop up notification in the page. For exam
 "You should choose your username”
 “This user name is already exists”
 
-
-* As a user I want to create & personalize my user profile.
-Put text here. (Talent Poll)
-
+* As a user I want to create & personalize my user profile:
+> Put text here. (Talent Poll)
 > Confirmation:
 Put text here.
 
-
 * As a user I interact with my friends through multiple options:
 > I want to be able to make posts on the platform by way of updating my status in the form of text or photo. I wan to be able to like & comment on the posts that my friends will make. I also want my friend to view, like & comment on my posts.
-
 > Confirmation:
 login necessary. text press enter to post. if picture, i can include text caption also
 update/delete by me ONLY. only i Can (I want to see a message on display)
 update/delete possible (only me, otherwise error message on screen)
 comment initially HIDDEN by default. I click VIEW. This creates less cluster on screen.
 
-
 * As a user, I want to connect with other users, by way of connection/friend requests:
 > Users can send friend requests to other users. Accept/delete friend request. View List of friends. Unfriend after accepting. Message option also there for personal interaction
 > Confirmation:
 Put text here.
 
-
 * As a user, I want to find specific friends & posts made by my friends:
 > There will be a search function in the homepage, where the user can search for posts or other profiles. The search function will take the input in the form of name, email address, phone number or tags from user and subsequently filter out the product or shop and will view it to the user. If any result is not available than the page will pop out “Not found”.
-
 > Confirmation:
 Put text here
 
-
 * As a user, I want to make payment onto the platform for further options:
 Put text here.
-
 > Confirmation: 
 Put text here.
 
