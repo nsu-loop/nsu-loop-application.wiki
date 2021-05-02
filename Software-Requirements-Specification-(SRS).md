@@ -99,18 +99,23 @@ After I register for an account, I want to be able to create & personalize my ow
 `Confirmation:`
 
 * User will be asked to register if they have not done it before.
-* System will ask the user to input details such as Name, Phone#, NSUID, Major subject, CGPA, Graduation Year, Compa``ny they work at etc.
-* User can update & remove any detail if they wish. Only the user can update their own profile. They can only view other's profile.
+* System will ask the user to input details such as Name, Phone#, NSUID, Major subject, CGPA, Graduation Year, Company they work at etc.
+* User will be provided the option to update & remove any detail if they wish. Only the user can update their own profile. They can only view other's profile.
 * If the user wants to cancel, they have to it before saving their progress.
-* User will be presented with a talent & a list of their friends. They can vote on which user possesses that talent. This data will show on each user's profile for other users to view.
+* User will be presented with a talent & a short random list of five of their friends. They can vote on which user possesses that talent. This data will show on each user's profile for other users to view.
 
-* As a user I interact with my friends through multiple options:
-> I want to be able to make posts on the platform by way of updating my status in the form of text or photo. I wan to be able to like & comment on the posts that my friends will make. I also want my friend to view, like & comment on my posts.
->> Confirmation:
-login necessary. text press enter to post. if picture, i can include text caption also
-update/delete by me ONLY. only i Can (I want to see a message on display)
-update/delete possible (only me, otherwise error message on screen)
-comment initially HIDDEN by default. I click VIEW. This creates less cluster on screen.
+_As a user I interact with my friends through multiple options:_
+
+I want to be able to let my connections/friends know what's on my mind by sharing posts in the form of photos , text or both. When they view my posts, I want to give them the option to to like or comment on my posts. 
+
+`Confirmation:`
+
+* User will be asked to register if they have not done it before.
+* They'll be displayed a text field & asked to fill it & press enter to post. 
+* If they want to upload a picture alongside a text body, they can do that too.
+* User update/delete by me ONLY. only i Can (I want to see a message on display)
+* update/delete possible (only me, otherwise error message on screen)
+* comment initially HIDDEN by default. I click VIEW. This creates less cluster on screen.
 
 * As a user, I want to connect with other users, by way of connection/friend requests:
 > Users can send friend requests to other users. Accept/delete friend request. View List of friends. Unfriend after accepting. Message option also there for personal interaction
