@@ -6,7 +6,7 @@ Prepared By:
 ### Anik Raihan Apurba 1813 424 042
 ### Fatema Kishwar Jahan 1731 925 642
 ### Shahnila 1610 450 042
-### Simon Bin Ahmed 1811 772 642	  
+### Simon Bin Akter 1811 772 642	  
 
 ***
 
