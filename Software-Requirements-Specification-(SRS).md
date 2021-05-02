@@ -113,24 +113,51 @@ I want to be able to let my connections/friends know what's on my mind by sharin
 * User will be asked to register if they have not done it before.
 * They'll be displayed a text field & asked to fill it & press enter to post. 
 * If they want to upload a picture alongside a text body, they can do that too.
-* User will have the option to update/delete their posts. me ONLY. only i Can (I want to see a message on display)
-* update/delete possible (only me, otherwise error message on screen)
-* comment initially HIDDEN by default. I click VIEW. This creates less cluster on screen.
+* User will have the option to update their posts. There will be a confirmation message displayed on screen after updating.
+* Only the user will be shown the option to delete. There will be a confirmation message displayed on screen after deleting.
+* Other users' comments will be initially hidden by default to avoid clutter on screen. Only after pressing the view button will the comments be displayed.
 
-* As a user, I want to connect with other users, by way of connection/friend requests:
-> Users can send friend requests to other users. Accept/delete friend request. View List of friends. Unfriend after accepting. Message option also there for personal interaction
->> Confirmation:
-Put text here.
+_As a user, I want to find specific friends & posts made by my friends:_
 
-* As a user, I want to find specific friends & posts made by my friends:
-> There will be a search function in the homepage, where the user can search for posts or other profiles. The search function will take the input in the form of name, email address, phone number or tags from user and subsequently filter out the product or shop and will view it to the user. If any result is not available than the page will pop out “Not found”.
->> Confirmation:
-Put text here
+I want to use this feature to search for things on the platform that I wish to find.
 
-* As a user, I want to make payment onto the platform for further options:
-Put text here.
->> Confirmation: 
-Put text here.
+`Confirmation:`
+
+* User will be asked to register if they have not done it before.
+* There will be a Find button in the navigation bar, where the user can search for posts or other user-profiles.
+* User will be shown options to search for posts made by their friends, or their friends themselves.
+* The search function will take the input in the form of name, email address, phone number or other categories like CGPA, Graduation Year, Major subject etc.
+* User will have the option to search with multiple tags by considering common properties.
+* Upon searching, the posts or user-profiles shown will be clickable which will redirect to a new page within the platform which has that original content.
+* If any result is not available than the page will pop out “Not found”.
+
+
+_As a user, I want to make payment onto the platform:_
+
+`Confirmation: `
+
+* User will be asked to register if they have not done it before.
+* User will be redirected to a page with two input fields: mobile number & Transaction ID
+* User will press submit after filling both these fields.
+* After submitting, there will be a message displayed depending on the case. If both the mobile number & transaction ID match with a recent pair on the database, "payment successful" message will display. If none match, 'payment unsuccessful" will display. If there is a match with a previously used pair, 'payment invalid' will display.
+
+_As a user, I want to connect with other users, by way of friend requests:_
+
+`Confirmation:`
+
+* User will be asked to register if they have not done it before.
+* Users can send friend requests to other users.
+* Users can choose to accept or delete friend request.
+* Users can View a list of their friends.
+* Users can choose to remove friend later after initially accepting their friend request.
+
+_As a user, I want to message my friends on the platform:_
+
+`Confirmation:`
+
+* Users can send a message to their friends.
+* Users can receive messages from their friends.
+* Users can delete a previously sent message.
 
 
 ### 3.2 Non Functional Requirements
