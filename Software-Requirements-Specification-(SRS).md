@@ -113,7 +113,7 @@ I want to be able to let my connections/friends know what's on my mind by sharin
 * User will be asked to register if they have not done it before.
 * They'll be displayed a text field & asked to fill it & press enter to post. 
 * If they want to upload a picture alongside a text body, they can do that too.
-* User update/delete by me ONLY. only i Can (I want to see a message on display)
+* User will have the option to update/delete their posts. me ONLY. only i Can (I want to see a message on display)
 * update/delete possible (only me, otherwise error message on screen)
 * comment initially HIDDEN by default. I click VIEW. This creates less cluster on screen.
 
