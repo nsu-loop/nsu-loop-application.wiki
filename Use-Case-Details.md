@@ -610,3 +610,65 @@ Blank notification
 * Successful: Message sending is successful
 * Un-successful: Message sending is not successful
 * Error: Error message displayed and is requested to send message request again
+
+
+# Use Case Name: Payment
+
+## Actor: Registered User
+### Description:
+ 
+* Login to the account. 
+* Can make payment.
+* will get success message.
+* will get unsuccess message if any error occured.
+
+### Exception:
+   
+* Payment can’t be loaded.
+* The provided information didn't matched with the database.
+* No database connection.
+* Required page not found.
+* Need to login again.
+
+### Precondition:
+ 
+* Need to have an account.
+* Need to login to the account first.
+* Need to have sufficient money in the deposit.
+* Need to know the privacy policy.
+* Need to know English language to understand the instructions. 
+
+### Post Condition:
+
+* Post update successful – Users have successfully provided the payment.
+* Post update unsuccessful – Stay in the same page showing error message.
+* Exception – Stay in the same page if possible.
+
+# Use Case Name: Talent Poll
+
+## Actor: Registered User
+### Description:
+ 
+* Login to the account. 
+* Can vote a user.
+* will update the particular user profile.
+
+### Exception:
+   
+* Page can’t be loaded.
+* No database connection.
+* Required page not found.
+* Need to login again.
+
+### Precondition:
+ 
+* Need to have an account.
+* Need to login to the account first.
+* Need to know the privacy policy.
+* Need to know English language to understand the instructions. 
+
+### Post Condition:
+
+* Post update successful – Users have successfully provided the rating.
+* Post update unsuccessful – Stay in the same page showing error message.
+* Exception – Stay in the same page if possible.
