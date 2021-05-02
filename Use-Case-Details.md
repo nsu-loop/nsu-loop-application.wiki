@@ -1,4 +1,4 @@
-# Use Case Name: Search (By Name, Location and Organization/Institution) 
+# Use Case Name: Find
 ## Actor: Registered User
 ### Description:
  
