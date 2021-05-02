@@ -57,7 +57,7 @@ Our target users will be fresh & recent university graduates seeking internships
 
 ### 2.3 Operating Environment
 * Operating System: Windows/ Linux/ Mac
-* Distributed Database: MySQL
+* Distributed Database: SQL Lite
 * Front-End: HTML, CSS, JavaScript
 * Back-End: Python
 * Framework: Django
@@ -75,20 +75,34 @@ It will be assumed that the users will possess good internet connectivity. Users
 ## Requirements
 
 ### 3.1 Functional Requirements
-* As a user, I want to register & login to the THE_NSU_LOOP platform:
-> There will be two different options in the homepage: Register and Sign-in. To sign-into the platform, A user must finish their registration first by provide the first name, last name, email address, user name, password (and retype password). Furthermore, the user must confirm their email and password. Nevertheless, if there have many usernames in one name, then the user needs to change his or her username. The registration information is stored on the database and in future the user will be logged in by providing email and password.
->> Confirmation:
-There should be a few confirmations or pop up notification in the page. For example, “Account Registration Successful!” and proceed to refer to login page. If registration is unsuccessful, one of the following applicable messages will display:
-“Email address in wrong format”
-“Your passwords did not match, please try again”
-"Please give your email first"
-"You should choose your username”
-“This user name is already exists”"You did not submit your password"
 
-* As a user I want to create & personalize my user profile:
-> Put text here. (Talent Poll)
->> Confirmation:
-Put text here.
+
+_As a user, I want to register & login to the THE_NSU_LOOP platform:_
+
+There will be two different options in the homepage: Register and Sign-in. To sign-into the platform, A user must finish their registration first by provide the first name, last name, email address, user name, password (and retype password). Furthermore, the user must confirm their email and password. Nevertheless, if there have many usernames in one name, then the user needs to change his or her username. The registration information is stored on the database and in future the user will be logged in by providing email and password.
+
+`Confirmation:`
+
+There should be a few confirmations or pop up notification in the page. For example, “Account Registration Successful!” and proceed to refer to login page. If registration is unsuccessful, one of the following applicable messages will display:
+
+* “Email address in wrong format”
+* “Your passwords did not match, please try again”
+* "Please give your email first"
+* "You should choose your username”
+* “This user name is already exists”
+* "You did not submit your password"
+
+_As a user I want to create & personalize my user profile:_
+
+After I register for an account, I want to be able to create & personalize my own user-profile. I want this user-profile to be a reflection of my the most important details. I want to put this information into the system so that potential employees can search for me using my given data. On the other hand, I also want to be able to search for other user-profiles using the same information provided by other users on the platform. I also want to add a profile picture. As a unique feature, I want to be verified of my skills by other users. For example, instead of just saying that I am skilled at a particular subject, I want other users to verify this for me so I can display this data on my profile.
+
+`Confirmation:`
+
+* User will be asked to register if they have not done it before.
+* System will ask the user to input details such as Name, Phone#, NSUID, Major subject, CGPA, Graduation Year, Compa``ny they work at etc.
+* User can update & remove any detail if they wish. Only the user can update their own profile. They can only view other's profile.
+* If the user wants to cancel, they have to it before saving their progress.
+* User will be presented with a talent & a list of their friends. They can vote on which user possesses that talent. This data will show on each user's profile for other users to view.
 
 * As a user I interact with my friends through multiple options:
 > I want to be able to make posts on the platform by way of updating my status in the form of text or photo. I wan to be able to like & comment on the posts that my friends will make. I also want my friend to view, like & comment on my posts.
