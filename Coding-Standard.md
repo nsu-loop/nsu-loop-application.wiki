@@ -72,7 +72,7 @@ For example
 A lowercase word or words.  Words are separated with underscores to improve readability. def keyword should be used at the beginning of  method name .
 ### `For example___`
 
-###     `def method_name () : `
+###     `def method_name() : `
 ###         `...... `
 ###   `method body`
 
