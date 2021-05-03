@@ -6,10 +6,10 @@ Sphinx is a feature-packed documentation generator that was originally created f
 
 ## How to install Sphinx?
 
-Please refer to this Installation Process
+Please refer to this [Installation Process](https://www.youtube.com/watch?v=b4iFyrLQQh4&t=186s)
 
 ## If you want to read more:
-Please refer to Sphinx's Official Documentation.
+Please refer to Sphinx's [Official Documentation](https://www.sphinx-doc.org/en/master/)
 
 Example:
 
