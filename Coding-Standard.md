@@ -1,8 +1,6 @@
-
-# Coding standard ___
 Coding standards are collections of rules and guidelines that determine the programming style, procedures, and methods defined for a specific language to be followed for each piece of code in a programming language. These coding standard usually cover organization, indentation comments, declarations, statements, white space, naming conventions, programming practices, programming principles, programming rules of thumb, architectural best practices, etc.
 
-# Purpose of using coding standard____
+# Purpose of using coding standard:
 1)	A coding standard gives a uniform appearance to the codes written by different engineers.
 2)	It improves readability, and maintainability of the code and it reduces complexity also.
 3)	It helps in code reuse and helps to detect error easily.
@@ -10,11 +8,11 @@ Coding standards are collections of rules and guidelines that determine the prog
 
 
 
-# Python Coding standards__
-# 	Indentation__
+# Python Coding standards:
+##	Indentation:
 
 Use of 4-space indentation and no tabs. 
-### For example ___
+### For example:
 ### `def student(name, nid, phone, email):`
 ### `    print(name)`
 ### `def function_name( variable_one, variable_two):`
@@ -30,7 +28,7 @@ To read easily and to distinguish between to lines of code a line length is kept
 
 For a small section of code ,They are useful when we have to write several lines of code to perform a single action, such as importing data from a file or updating a database entry. They are important as they help others understand the purpose and functionality of a given code block.
 Start each line with a # followed by a single space.
-### `For example__`
+### `For example:`
 ###     `# Loop over i ten times and print out the value of i`
 ###     `# new line character`
 ### `for i in range(0, 10):`
@@ -41,25 +39,25 @@ Inline comments explain a single statement in a piece of code.  inline comments 
 ### `For example`
 ### `x = 5  # This is an inline comment`
 
-#  	Use of spaces  for comma’s___
+#  	Use of spaces  for comma’s:
 ### ` For comma’s  example a = f(1, 2) + g(3, 4)`
 
 # 	Naming Conventions 
 
-## •	Choosing  name __Choosing names for our variables, functions, classes, is to use descriptive names to make it clear what the object represents.
+## •	Choosing  name: Choosing names for our variables, functions, classes, is to use descriptive names to make it clear what the object represents.
 ### `name = 'John Smith'`
 ### `first_name, last_name = name.split()`
 ### `print(last_name, first_name)`
 
-## •	Class Names___
+## •	Class Names:
 Class names should normally use the Pascal Casing convention.
 ### `class FriendRequest:`
 ###       `...........`
 ### `class FriendList:`
 ###       `......`
-## •	Exception Names__
+## •	Exception Names:
 Because exceptions should be classes, the class naming convention applies here. However,  the suffix "Error" on our exception names (if the exception actually is an error) will be used.
-## •	Function Names___
+## •	Function Names:
 Function names should be lowercase, with words separated by underscores as necessary to improve readability.def keyword should be used at the beginning of function name .
 For example 
 ### `def my_function():`
@@ -68,22 +66,22 @@ For example
  A lowercase single letter, word, or words. Separate words with underscores to improve readability..
 ### `For example__`
 ### `x, var, my_variable`
-## •	method name____
+## •	method name:
 A lowercase word or words.  Words are separated with underscores to improve readability. def keyword should be used at the beginning of  method name .
-### `For example___`
+### `For example:`
 
 ###     `def method_name() : `
 ###         `...... `
 ###   `method body`
 
-## •	Constant name___
+## •	Constant name:
 An uppercase single letter, word, or words. Separate words with underscores to improve readability
 ### `For example_`
 ### `CONSTANT, MY_CONSTANT, MY_LONG_CONSTANT.`
 
-## •	Module name___
+## •	Module name:
 A short, lowercase word or words. Separate words with underscores to improve readability
-### `For example__`
+### `For example:`
 ### `module.py, my_module.py`
 
 # 	 Imports
@@ -93,28 +91,28 @@ Imports should be grouped in the following order:
 1.	Standard library imports.
 2.	Related third party imports.
 3.	Local application/library specific imports.
-### `For example___`
+### `For example:`
 ### `import os`
 ### `import sys`
 ### `from subprocess import Popen, PIPE`
 
 
 
-# 	Control Structures in Python__
+# 	Control Structures in Python:
 (For making decision , branching )
 if /if-else /if-elif /while/for are used with colon and proper indentation and branching and break should be used . brackets should not be use at all in any cost..
 For example 
-## •	Selections___
+## •	Selections:
 ### `a = 33`
 ### `b = 33`
 ### `if b > a:`
 ###   `print("b is greater than a")`
 ### `elif a == b:`
 ###   `print("a and b are equal")`
-### `•	loops___`
+### `•	loops:`
 ### `i = 1`
 ### `while i < 6:`
 ###   `print(i)`
 ###   `i += 1`
-# 	File naming convention in Python___
-modules (filenames) should have short, all-lowercase names, and they can contain underscores;
+# 	File naming convention in Python:
+modules (filenames) should have short, all-lowercase names, and they can contain underscores.
