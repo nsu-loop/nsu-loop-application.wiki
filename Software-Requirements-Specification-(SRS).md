@@ -83,14 +83,24 @@ There will be two different options in the homepage: Register and Sign-in. To si
 
 `Confirmation:`
 
-There should be a few confirmations or pop up notification in the page. For example, “Account Registration Successful!” and proceed to refer to login page. If registration is unsuccessful, one of the following applicable messages will display:
+There should be a few confirmations or pop up notification in the create new account page. For example, “Account Registration Successful!” and proceed to refer to login page. If registration is unsuccessful, one of the following applicable messages will display:
 
 * “Email address in wrong format”
-* “Your passwords did not match, please try again”
 * "Please give your email first"
 * "You should choose your username”
 * “This user name is already exists”
-* "You did not submit your password"
+* “Email is already exists”
+* “Password must have at least 8 characters long”
+* "Password and confirm password does not match"
+
+`Confirmation:`
+
+There should be a few confirmations or pop up notification in the login page. If login is unsuccessful, one of the following applicable messages will display:
+
+* “Invalid credentials”
+* “Please make sure you are not a robot”
+* “Invalid captcha”
+
 
 _As a user I want to create & personalize my user profile:_
 
