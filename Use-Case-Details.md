@@ -672,3 +672,34 @@ Blank notification
 * Post update successful – Users have successfully provided the rating.
 * Post update unsuccessful – Stay in the same page showing error message.
 * Exception – Stay in the same page if possible.
+
+# Use Case Name: Jackpot
+
+## Actor: Registered User
+### Description:
+ 
+* Login to the account. 
+* Can pick a number.
+* will show the result.
+* show winner if the guess is correct.
+8 show try again if the guess is wrong.
+
+### Exception:
+   
+* Page can’t be loaded.
+* No database connection.
+* Required page not found.
+* Need to login again.
+
+### Precondition:
+ 
+* Need to have an account.
+* Need to login to the account first.
+* Need to know the privacy policy.
+* Need to know English language to understand the instructions. 
+
+### Post Condition:
+
+* Post update successful – Users have successfully provided the guess value.
+* Post update unsuccessful – Stay in the same page showing error message.
+* Exception – Stay in the same page if possible.
