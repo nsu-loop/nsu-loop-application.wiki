@@ -127,6 +127,16 @@ I want to be able to let my connections/friends know what's on my mind by sharin
 * Only the user will be shown the option to delete. There will be a confirmation message displayed on screen after deleting.
 * Other users' comments will be initially hidden by default to avoid clutter on screen. Only after pressing the view button will the comments be displayed.
 
+_As a user, if I am bored I want to play a simple game without exiting the platform, maybe with a possibility some kind of a reward:_
+ 
+`Confirmation:`
+* User will be asked to register if they have not done it before.
+* A simple feature will be added to the navigation bar.
+* Single input feature with a binary win/lose outcome.
+* If input value matches with specific value in database, message will display "Congratulations!"
+* If input value does not match with specific value in database, message will display "Sorry!!"
+* If input value matches with specific value in database once but user tries to input it again, message will display "Sorry!"
+
 _As a user, I want to find specific friends & posts made by my friends:_
 
 I want to use this feature to search for things on the platform that I wish to find.
