@@ -61,8 +61,9 @@ Because exceptions should be classes, the class naming convention applies here. 
 Function names should be lowercase, with words separated by underscores as necessary to improve readability.def keyword should be used at the beginning of function name .
 For example 
 ### `def my_function():`
-### `   print("Hello from a function")`
-## 	Variable Names
+        print("Hello from a function")
+
+ 	Variable Names
 
 A lowercase single letter, word, or words. Separate words with underscores to improve readability..
 ### `For example__`
