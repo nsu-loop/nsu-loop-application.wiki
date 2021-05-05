@@ -13,10 +13,10 @@ Coding standards are collections of rules and guidelines that determine the prog
 
 Use of 4-space indentation and no tabs. 
 ### For example:
-### `def student(name, nid, phone, email):`
-### `    print(name)`
-### `def function_name( variable_one, variable_two):`
-###  `   print(variable_one)`
+### def student(name, nid, phone, email):
+        print(name)
+### def function_name( variable_one, variable_two):
+        print(variable_one)
 
 ## •	Indentation Following Line Breaks
 To read easily and to distinguish between to lines of code a line length is kept to a maximum of 79 characters
@@ -32,7 +32,7 @@ Start each line with a # followed by a single space.
 ###     `# Loop over i ten times and print out the value of i`
 ###     `# new line character`
 ### `for i in range(0, 10):`
-### `print(i, '\n')`
+         print(i, '\n')
 
 ## •	Inline Comments
 Inline comments explain a single statement in a piece of code.  inline comments should be on the same line as the statement they refer to. Separated by   by two or more spaces from the statement. Should Start inline comments with a # and a single space, like block comments.
@@ -52,9 +52,9 @@ Inline comments explain a single statement in a piece of code.  inline comments 
 ## •	Class Names:
 Class names should normally use the Pascal Casing convention.
 ### `class FriendRequest:`
-###       `...........`
+         ...........
 ### `class FriendList:`
-###       `......`
+         ...........
 ## •	Exception Names:
 Because exceptions should be classes, the class naming convention applies here. However,  the suffix "Error" on our exception names (if the exception actually is an error) will be used.
 ## •	Function Names:
@@ -72,8 +72,8 @@ A lowercase word or words.  Words are separated with underscores to improve read
 ### `For example:`
 
 ###     `def method_name() : `
-###         `...... `
-###   `method body`
+             ............
+             method body
 
 ## •	Constant name:
 An uppercase single letter, word, or words. Separate words with underscores to improve readability
@@ -107,13 +107,13 @@ For example
 ### `a = 33`
 ### `b = 33`
 ### `if b > a:`
-###   `print("b is greater than a")`
+         print("b is greater than a")
 ### `elif a == b:`
-###   `print("a and b are equal")`
-### `•	loops:`
-### `i = 1`
+         print("a and b are equal")
+### `loops:`
+         i = 1
 ### `while i < 6:`
-###   `print(i)`
-###   `i += 1`
+         print(i)
+         i += 1
 # 	File naming convention in Python:
 modules (filenames) should have short, all-lowercase names, and they can contain underscores.
