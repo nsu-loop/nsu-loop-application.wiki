@@ -63,6 +63,10 @@ For example
 ### `def my_function():`
 ### `print("Hello from a function")`
 ## •	Variable Names
+
+###  def __str__(self):
+         return str(self.content[:20])  
+
  A lowercase single letter, word, or words. Separate words with underscores to improve readability..
 ### `For example__`
 ### `x, var, my_variable`
