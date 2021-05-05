@@ -62,8 +62,7 @@ Function names should be lowercase, with words separated by underscores as neces
 For example 
 ### `def my_function():`
         print("Hello from a function")
-
- 	Variable Names
+        Variable Names
 
 A lowercase single letter, word, or words. Separate words with underscores to improve readability..
 ### `For example__`
