@@ -46,17 +46,17 @@ Inline comments explain a single statement in a piece of code.  inline comments 
 ### `first_name, last_name = name.split()`
 ### `print(last_name, first_name)`
 
-#Class Names:
+#Class Name:
 Class names should normally use the Pascal Casing convention.
 
 ### `class FriendRequest:`
          ...........
 ### `class FriendList:`
          ...........
-# Exception Names:
+# Exception Name:
 Because exceptions should be classes, the class naming convention applies here. However,  the suffix "Error" on our exception names (if the exception actually is an error) will be used.
 
-# Function Names:
+# Function Name:
 Function names should be lowercase, with words separated by underscores as necessary to improve readability.def keyword should be used at the beginning of the function name.
 
 For example: 
@@ -69,7 +69,7 @@ A lowercase single letter, word, or words. Separate words with underscores to im
 ### `For example__`
 ### `x, var, my_variable`
 
-# method name:
+# Method Name:
 A lowercase word or words.  Words are separated with underscores to improve readability. def keyword should be used at the beginning of  method name .
 ### `For example:`
 
@@ -77,13 +77,13 @@ A lowercase word or words.  Words are separated with underscores to improve read
              ............
              method body
 
-# Constant name:
+# Constant Name:
 An uppercase single letter, word, or words. Separate words with underscores to improve readability.
 
 ### `For example_`
 ### `CONSTANT, MY_CONSTANT, MY_LONG_CONSTANT.`
 
-# Module name:
+# Module Name:
 A short, lowercase word or words. Separate words with underscores to improve readability
 ### `For example:`
 ### `module.py, my_module.py`
@@ -119,5 +119,5 @@ For example
 ### `while i < 6:`
          print(i)
          i += 1
-# File naming convention in Python:
+# File Naming Convention in Python:
 modules (filenames) should have short, all-lowercase names, and they can contain underscores.
