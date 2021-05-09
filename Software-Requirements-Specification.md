@@ -1,7 +1,7 @@
 # _THE NSU LOOP_
 
 
-_This SRS is prepared by:_
+_This document is prepared by:_
 
 **Ahnaf Ismat Tasin 1731 754 042**
 
