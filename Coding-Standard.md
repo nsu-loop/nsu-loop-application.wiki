@@ -1,4 +1,4 @@
-A coding standard gives a uniform appearance to the codes written by different engineers & improves the readability & maintainability of the code. Below is the coding standard which our team will follow.
+A coding standard gives a uniform appearance to the codes written by different engineers & improves readability & maintainability. Below is the coding standard which our team will follow.
 
 
 # Indentation:
