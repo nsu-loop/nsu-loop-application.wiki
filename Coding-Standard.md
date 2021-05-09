@@ -28,8 +28,11 @@ Inline comments explain a single statement in a piece of code.  inline comments 
 ### **_For example_:**
 ### `x = 5  # This is an inline comment`
 
-# Single Space After a Comma
-### ` For comma’s  example a = f(1, 2) + g(3, 4)`
+# Space After a Comma
+There should always be a single space after comma
+
+### **_For example_:**
+### `a = f(1, 2) + g(3, 4)`
 
 # Naming Convention 
 
@@ -96,9 +99,8 @@ Imports should be grouped in the following order:
 # Control Structures in Python
 (For making decision , branching )
 
-if /if-else /if-elif /while/for are used with colon and proper indentation and branching and break should be used. brackets should not be used at all at any cost.
+if /if-else /if-elif /while/for are used with colon and proper indentation and branching and break should be used. Brackets should not be used.
 ### **_For example_:**
-##   Selections:
 ### `a = 33`
 ### `b = 33`
 ### `if b > a:`
