@@ -1,6 +1,6 @@
-A coding standard gives a uniform appearance to the codes written by different engineers & improves the readability & maintainability of the code and it reduces complexity also.
+A coding standard gives a uniform appearance to the codes written by different engineers & improves the readability & maintainability of the code. Below is the coding standard which our team will follow.
 
-Python Coding standards:
+
 # Indentation:
 
 ## Use of 4-space indentation and no tabs. 
