@@ -112,3 +112,6 @@ if /if-else /if-elif /while/for are used with colon and proper indentation and b
          i += 1
 # File Naming Convention in Python:
 modules (filenames) should have short, all-lowercase names, and they can contain underscores.
+
+### **_For example_:**
+posts, profiles, find
