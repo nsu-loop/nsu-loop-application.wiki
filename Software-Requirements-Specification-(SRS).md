@@ -1,12 +1,17 @@
 # THE_NSU_LOOP
 
 
-Prepared By:
-### Ahnaf Ismat Tasin 1731 754 042
-### Anik Raihan Apurba 1813 424 042
-### Fatema Kishwar Jahan 1731 925 642
-### Shahnila 1610 450 042
-### Simon Bin Akter 1811 772 642	  
+_This SRS is prepared by:_
+
+**Ahnaf Ismat Tasin 1731 754 042**
+
+**Anik Raihan Apurba 1813 424 042**
+
+**Fatema Kishwar Jahan 1731 925 642**
+
+**Shahnila 1610 450 042**
+
+**Simon Bin Akter 1811 772 642**	  
 
 ***
 
