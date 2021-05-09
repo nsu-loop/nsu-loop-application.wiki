@@ -1,4 +1,4 @@
-# THE_NSU_LOOP
+# THE NSU LOOP
 
 
 _This SRS is prepared by:_
