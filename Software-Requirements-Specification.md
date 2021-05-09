@@ -182,7 +182,6 @@ _As a user, I want to message my friends on the platform:_
 
 * Users can send a message to their friends.
 * Users can receive messages from their friends.
-* Users can delete a previously sent message.
 
 
 ### 3.2 Non Functional Requirements
