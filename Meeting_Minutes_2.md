@@ -20,14 +20,14 @@
 
 | Actions  | Allocated Team Members | Deadline |
 | ------------- | ------------- |--------------|
-| Use Case diagram | AIT  | 25-03-2021 |
-| Use Case details | AIT  | 25-03-2021 |
-| Create a draft Ul for “Sign Up Page“ Use Case    | AA  | 25-03-2021 |
-| Create a draft Ul for “Sign In Page“ Use Case    | FK | 25-03-2021 |
-| Create a draft Ul for “Create Profile“ Use Case  | FK  | 25-03-2021 |
-| Create a draft Ul for “View Connections Profile“ Use Case  | FK  | 25-03-2021 |
-| Create a draft Ul for “Send Connection Request“ Use Case  | Sh  | 25-03-2021 |
-| Create a draft Ul for “Accept Connection Request“ Use Case  | Sh | 25-03-2021 |
-| Create a draft Ul for “Accept Connection Request“ Use Case  | Sh | 25-03-2021 |
-| Create a draft Ul for “Status Update“ Use Case  | SBA | 25-03-2021 | 25-03-2021|
+| Use Case Diagram | Everyone  | 25-03-2021 |
+| Use Case Details | Everyone  | 25-03-2021 |
+| Create a Draft UI for “Sign Up Page“ Use Case    | AA  | 25-03-2021 |
+| Create a Draft UI for “Sign In Page“ Use Case    | AA | 25-03-2021 |
+| Create a Draft UI for “Create Profile“ Use Case  | FK  | 25-03-2021 |
+| Create a Draft UI for “Find“ Use Case  | AIT | 25-03-2021 |
+| Create a Draft UI for “Send Connection Request“ Use Case  | Sh | 25-03-2021 |
+| Create a Draft UI for “Accept Connection Request“ Use Case  | Sh | 25-03-2021 |
+| Create a Draft UI for “Create a Post“ Use Case  | SBA | 25-03-2021 |
+| Create a Draft UI for “Status Update“ Use Case  | SBA | 25-03-2021 | 25-03-2021|
 
