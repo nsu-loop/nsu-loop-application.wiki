@@ -110,7 +110,7 @@ if /if-else /if-elif /while/for are used with colon and proper indentation and b
 ### `while i < 6:`
          print(i)
          i += 1
-# File Naming Convention in Python:
+# Naming Files:
 modules (filenames) should have short, all-lowercase names, and they can contain underscores.
 
 ### **_For example_:**
