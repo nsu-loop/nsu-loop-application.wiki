@@ -3,7 +3,7 @@ A coding standard gives a uniform appearance to the codes written by different e
 
 # Indentation
 
-## Use of 4-space indentation and no tabs. 
+## Use of 4-Space Indentation & No Tabs. 
 ### **_For example_:**
 ### def student(name, nid, phone, email):
         print(name)
@@ -11,7 +11,7 @@ A coding standard gives a uniform appearance to the codes written by different e
         print(variable_one)
 
 
-# Use of Comments
+# Comments
 ## Block Comment
 
 For a small section of code, They are useful when we have to write several lines of code to perform a single action, such as importing data from a file or updating a database entry. They are important as they help others understand the purpose and functionality of a given code block.
