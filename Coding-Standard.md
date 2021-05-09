@@ -3,7 +3,7 @@ A coding standard gives a uniform appearance to the codes written by different e
 
 # Indentation
 
-## Use of 4-Space Indentation & No Tabs. 
+## 4-Space Indentation & No Tabs. 
 ### **_For example_:**
 ### def student(name, nid, phone, email):
         print(name)
