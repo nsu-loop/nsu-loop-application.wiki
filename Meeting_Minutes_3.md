@@ -23,7 +23,7 @@
 
 | Actions  | Allocated Team Members | Deadline |
 | ------------- | ------------- |--------------|
-| research unit-testing tool  | Sh, FK  |11-04-2021|
-| research architecture pattern  | SBA, AA  |11-04-2021|
+| research unit-testing tool  | SBA, FK  |11-04-2021|
+| research architecture pattern  | Sh, AA  |11-04-2021|
 | create GitHub branches  | AIT  |11-04-2021|
 
