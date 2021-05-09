@@ -1,5 +1,3 @@
-Coding standards are collections of rules and guidelines that determine the programming style, procedures, and methods defined for a specific language to be followed for each piece of code in a programming language. This coding standard usually covers organization, indentation comments, declarations, statements, white space, naming conventions, programming practices, programming principles, programming rules of thumb, architectural best practices, etc.
-
 # Purpose of using coding standard:
 1)	A coding standard gives a uniform appearance to the codes written by different engineers.
 2)	It improves the readability, and maintainability of the code and it reduces complexity also.
