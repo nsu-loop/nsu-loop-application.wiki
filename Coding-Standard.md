@@ -1,9 +1,4 @@
-# Purpose of Following a Coding Standard:
-* A coding standard gives a uniform appearance to the codes written by different engineers.
-* It improves the readability, and maintainability of the code and it reduces complexity also.
-* It helps in code reuse and helps to detect errors easily.
-* It promotes sound programming practices and increases the efficiency of the programmers.
-
+A coding standard gives a uniform appearance to the codes written by different engineers & improves the readability & maintainability of the code and it reduces complexity also.
 
 Python Coding standards:
 # Indentation:
