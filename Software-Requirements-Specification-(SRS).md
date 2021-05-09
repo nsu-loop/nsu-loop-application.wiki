@@ -204,10 +204,9 @@ Security requirements of the system:
 * The average response time for user login after entering user name and password should be no more than 3 seconds and the maximum response time should be 10 seconds.
 
 
-# Appendix A
+# Appendix
 
 ## Glossary
 
 SRS: A software requirements specification (SRS) is a description of a software system to be developed. The software requirements specification lays out functional and non-functional requirements, and it may include a set of use cases that describe user interactions that the software must provide to the user for perfect interaction.
 
- NID: The National Identity Card (NID) is a compulsory identity document issued to every Bangladeshi citizen upon turning 18 years of age. The NID is a government issued photo ID just like the Bangladeshi Driver’s license, which is also a bio-metric, microchip embedded, smart identity card. The NID is required by Bangladeshi citizens for multiple essential public services, such as obtaining utility connections, as well as private services, such as opening bank accounts, in Bangladesh.
