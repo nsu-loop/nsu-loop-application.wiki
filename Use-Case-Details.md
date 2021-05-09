@@ -28,7 +28,7 @@
 
 
 # Use Case Name: Create Profile
-## Actor:
+## Actor: Registered User
 
 ### Description
 * User has to provide mandatory information such as name, NSU ID, Work Experience etc)
