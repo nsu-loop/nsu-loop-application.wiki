@@ -1,7 +1,7 @@
 A coding standard gives a uniform appearance to the codes written by different engineers & improves readability & maintainability. Below is the coding standard which our team will follow:
 
 
-# Indentation:
+# Indentation
 
 ## Use of 4-space indentation and no tabs. 
 ### **_For example_:**
@@ -28,7 +28,7 @@ Inline comments explain a single statement in a piece of code.  inline comments 
 ### **_For example_:**
 ### `x = 5  # This is an inline comment`
 
-# Use a Single Space After a Comma:
+# Single Space After a Comma
 ### ` For comma’s  example a = f(1, 2) + g(3, 4)`
 
 # Naming Convention 
@@ -40,7 +40,7 @@ Inline comments explain a single statement in a piece of code.  inline comments 
 ### `first_name, last_name = name.split()`
 ### `print(last_name, first_name)`
 
-# Class Name:
+# Class Name
 Class names should normally use the **Pascal Casing ** convention.
 
 ### **_For example_:**
@@ -48,10 +48,10 @@ Class names should normally use the **Pascal Casing ** convention.
          ...........
 ### `class FriendList:`
          ...........
-# Exception Name:
+# Exception Name
 Because exceptions should be classes, the class naming convention applies here. However,  the suffix "Error" on our exception names (if the exception actually is an error) will be used.
 
-# Function Name:
+# Function Name
 Function names should be lowercase, with words separated by underscores as necessary to improve readability.def keyword should be used at the beginning of the function name.
 
 ### **_For example_:**
@@ -60,7 +60,7 @@ Function names should be lowercase, with words separated by underscores as neces
         print("Hello from a function")
         Variable Names
 
-# Method Name:
+# Method Name
 A lowercase word or words.  Words are separated with underscores to improve readability. def keyword should be used at the beginning of  method name .
 ### **_For example_:**
 
@@ -68,13 +68,13 @@ A lowercase word or words.  Words are separated with underscores to improve read
              ............
              method body
 
-# Constant Name:
+# Constant Name
 An uppercase single letter, word, or words. Separate words with underscores to improve readability.
 
 ### **_For example_:**
 ### `CONSTANT, MY_CONSTANT, MY_LONG_CONSTANT.`
 
-# Module Name:
+# Module Name
 A short, lowercase word or words. Separate words with underscores to improve readability
 ### **_For example_:**
 ### `module.py, my_module.py`
@@ -93,7 +93,7 @@ Imports should be grouped in the following order:
 ### `import sys`
 ### `from subprocess import Popen, PIPE`
 
-# Control Structures in Python:
+# Control Structures in Python
 (For making decision , branching )
 
 if /if-else /if-elif /while/for are used with colon and proper indentation and branching and break should be used. brackets should not be used at all at any cost.
@@ -110,7 +110,7 @@ if /if-else /if-elif /while/for are used with colon and proper indentation and b
 ### `while i < 6:`
          print(i)
          i += 1
-# Naming Files:
+# Naming Files
 modules (filenames) should have short, all-lowercase names, and they can contain underscores.
 
 ### **_For example_:**
