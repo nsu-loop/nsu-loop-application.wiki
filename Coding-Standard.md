@@ -9,7 +9,7 @@ Python Coding standards:
 # Indentation:
 
 ## Use of 4-space indentation and no tabs. 
-### For example:
+### **_For example_:**
 ### def student(name, nid, phone, email):
         print(name)
 ### def function_name( variable_one, variable_two):
@@ -17,35 +17,38 @@ Python Coding standards:
 
 
 # Use of Comments
-## Block Comments
+## Block Comment
 
 For a small section of code, They are useful when we have to write several lines of code to perform a single action, such as importing data from a file or updating a database entry. They are important as they help others understand the purpose and functionality of a given code block.
 Start each line with a # followed by a single space.
 
-### `For example:`
+### **_For example_:**
 ###     `# Loop over i ten times and print out the value of i`
 ###     `# new line character`
 ### `for i in range(0, 10):`
          print(i, '\n')
 
-## Inline Comments
+## Inline Comment
 Inline comments explain a single statement in a piece of code.  inline comments should be on the same line as the statement they refer to. Separated by two or more spaces from the statement. Should Start inline comments with a # and a single space, like block comments.
-### `For example`
+### **_For example_:**
 ### `x = 5  # This is an inline comment`
 
 # Use a Single Space After a Comma:
 ### ` For comma’s  example a = f(1, 2) + g(3, 4)`
 
-# Naming Conventions 
+# Naming Convention 
 
 ##Choosing  name: Choosing names for our variables, functions, classes, is to use descriptive names to make it clear what the object represents.
+
+### **_For example_:**
 ### `name = 'John Smith'`
 ### `first_name, last_name = name.split()`
 ### `print(last_name, first_name)`
 
-#Class Name:
+# Class Name:
 Class names should normally use the **Pascal Casing ** convention.
 
+### **_For example_:**
 ### `class FriendRequest:`
          ...........
 ### `class FriendList:`
@@ -56,19 +59,15 @@ Because exceptions should be classes, the class naming convention applies here. 
 # Function Name:
 Function names should be lowercase, with words separated by underscores as necessary to improve readability.def keyword should be used at the beginning of the function name.
 
-For example: 
+### **_For example_:**
 
 ### `def my_function():`
         print("Hello from a function")
         Variable Names
 
-A lowercase single letter, word, or words. Separate words with underscores to improve readability..
-### `For example__`
-### `x, var, my_variable`
-
 # Method Name:
 A lowercase word or words.  Words are separated with underscores to improve readability. def keyword should be used at the beginning of  method name .
-### `For example:`
+### **_For example_:**
 
 ###     `def method_name() : `
              ............
@@ -77,12 +76,12 @@ A lowercase word or words.  Words are separated with underscores to improve read
 # Constant Name:
 An uppercase single letter, word, or words. Separate words with underscores to improve readability.
 
-### **For example:**
+### **_For example_:**
 ### `CONSTANT, MY_CONSTANT, MY_LONG_CONSTANT.`
 
 # Module Name:
 A short, lowercase word or words. Separate words with underscores to improve readability
-### `For example:`
+### **_For example_:**
 ### `module.py, my_module.py`
 
 # Imports
@@ -94,7 +93,7 @@ Imports should be grouped in the following order:
 2.	Related third party imports.
 3.	Local application/library specific imports.
 
-### `For example:`
+### **_For example_:**
 ### `import os`
 ### `import sys`
 ### `from subprocess import Popen, PIPE`
@@ -103,7 +102,7 @@ Imports should be grouped in the following order:
 (For making decision , branching )
 
 if /if-else /if-elif /while/for are used with colon and proper indentation and branching and break should be used. brackets should not be used at all at any cost.
-For example 
+### **_For example_:**
 ##   Selections:
 ### `a = 33`
 ### `b = 33`
