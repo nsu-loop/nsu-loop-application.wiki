@@ -1,8 +1,8 @@
-# Purpose of using coding standard:
-1)	A coding standard gives a uniform appearance to the codes written by different engineers.
-2)	It improves the readability, and maintainability of the code and it reduces complexity also.
-3)	It helps in code reuse and helps to detect errors easily.
-4)	It promotes sound programming practices and increases the efficiency of the programmers.
+# Purpose of Following a Coding Standard:
+* A coding standard gives a uniform appearance to the codes written by different engineers.
+* It improves the readability, and maintainability of the code and it reduces complexity also.
+* It helps in code reuse and helps to detect errors easily.
+* It promotes sound programming practices and increases the efficiency of the programmers.
 
 
 Python Coding standards:
@@ -14,9 +14,6 @@ Python Coding standards:
         print(name)
 ### def function_name( variable_one, variable_two):
         print(variable_one)
-
-# Indentation Following Line Breaks
-To read easily and to distinguish between two lines of code a line length is kept to a maximum of 79 characters
 
 
 # Use of Comments
@@ -36,7 +33,7 @@ Inline comments explain a single statement in a piece of code.  inline comments 
 ### `For example`
 ### `x = 5  # This is an inline comment`
 
-# Use of spaces  for comma’s:
+# Use a Single Space After a Comma:
 ### ` For comma’s  example a = f(1, 2) + g(3, 4)`
 
 # Naming Conventions 
@@ -47,7 +44,7 @@ Inline comments explain a single statement in a piece of code.  inline comments 
 ### `print(last_name, first_name)`
 
 #Class Name:
-Class names should normally use the Pascal Casing convention.
+Class names should normally use the **Pascal Casing ** convention.
 
 ### `class FriendRequest:`
          ...........
@@ -80,7 +77,7 @@ A lowercase word or words.  Words are separated with underscores to improve read
 # Constant Name:
 An uppercase single letter, word, or words. Separate words with underscores to improve readability.
 
-### `For example_`
+### **For example:**
 ### `CONSTANT, MY_CONSTANT, MY_LONG_CONSTANT.`
 
 # Module Name:
