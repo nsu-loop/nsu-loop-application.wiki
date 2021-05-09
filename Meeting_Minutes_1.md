@@ -22,8 +22,8 @@
 
 | Actions  | Allocated Team Members | Deadline |
 | ------------- | ------------- |--------------|
-| Research Coding Standards  |Sh, AIT, SBA  |19-03-2021|
-| Documentation Tool  | AA, FK  |19-03-2021|
+| Research Coding Standards  |Sh, AA  |19-03-2021|
+| Documentation Tool  | AIT, SBA, FK  |19-03-2021|
 
 
 
