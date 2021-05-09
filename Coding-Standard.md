@@ -96,7 +96,7 @@ Imports should be grouped in the following order:
 ### `import sys`
 ### `from subprocess import Popen, PIPE`
 
-# Control Structures in Python
+# Control Structures
 (For making decision , branching )
 
 if /if-else /if-elif /while/for are used with colon and proper indentation and branching and break should be used. Brackets should not be used.
